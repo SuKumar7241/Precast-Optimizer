@@ -260,5 +260,3 @@ Prototype — For demonstration and industrial presentation purposes.
 **Construction Technology Companies** — L&T, Tata Projects, Shapoorji Pallonji, NCC Ltd., and similar industrial precast operators.
 
 ---
-
-*Developed by AI Engineer · Python · scikit-learn · Streamlit*
